@@ -22,20 +22,20 @@ _Docker, CI/CD, Github Actions, Nginx, Jenkins, Vercel, Digital Ocean, Tencent, 
 <!--START_SECTION:wakatime-->
 
 ```typescript
-From: 13 March 2023 - To: 02 December 2026
+From: 13 March 2023 - To: 03 December 2026
 
-Total Time: 3,379 hrs 7 mins
+Total Time: 3,385 hrs 12 mins
 
-TypeScript                 2,141 hrs 38 mins     ███████████████▒░░░░░░░░░   61.05 %
-Markdown                   348 hrs 32 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.94 %
-JavaScript                 222 hrs 25 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.34 %
-Java                       187 hrs 35 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.35 %
-JSON                       167 hrs 7 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.76 %
-Other                      128 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 %
-YAML                       71 hrs 7 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.03 %
-Bash                       48 hrs 33 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.38 %
-Docker                     30 hrs 59 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.88 %
-HTML                       27 hrs 59 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.80 %
+TypeScript                 2,141 hrs 53 mins     ███████████████▒░░░░░░░░░   60.94 %
+Markdown                   351 hrs 16 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.99 %
+JavaScript                 222 hrs 25 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
+Java                       187 hrs 35 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.34 %
+JSON                       167 hrs 8 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.76 %
+Other                      129 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 %
+YAML                       71 hrs 7 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.02 %
+Bash                       48 hrs 37 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.38 %
+Docker                     31 hrs 14 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.89 %
+HTML                       29 hrs 7 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
 ```
 
 <!--END_SECTION:wakatime-->
